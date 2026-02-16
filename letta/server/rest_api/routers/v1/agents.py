@@ -1557,6 +1557,7 @@ async def send_message(
     model_compatible = agent.llm_config.model_endpoint_type in [
         "anthropic",
         "openai",
+        "openrouter",
         "together",
         "google_ai",
         "google_vertex",
@@ -1838,6 +1839,7 @@ async def _process_message_background(
         model_compatible = agent.llm_config.model_endpoint_type in [
             "anthropic",
             "openai",
+            "openrouter",
             "together",
             "google_ai",
             "google_vertex",
@@ -2158,6 +2160,7 @@ async def preview_model_request(
     model_compatible = agent.llm_config.model_endpoint_type in [
         "anthropic",
         "openai",
+        "openrouter",
         "together",
         "google_ai",
         "google_vertex",
@@ -2213,6 +2216,7 @@ async def summarize_messages(
     model_compatible = agent.llm_config.model_endpoint_type in [
         "anthropic",
         "openai",
+        "openrouter",
         "together",
         "google_ai",
         "google_vertex",
